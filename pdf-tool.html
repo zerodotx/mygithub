@@ -1,1 +1,17 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PDF Tool · MyGitHub Tools</title><link rel="stylesheet" href="assets/css/framework.css"></head><body class="app-body"><header class="app-header"><div class="app-head-inner"><a class="brand" href="./"><span class="brand-mark">M</span><span>MyGitHub <small>Tools</small></span></a><button class="theme-btn" data-action="theme">◐</button></div></header><main class="app-main pdf-main"><a class="back-link" href="pdf-tools.html">← PDF tools</a><section class="app-welcome"><span class="eyebrow">PDF TOOL</span><h1 id="pdf-tool-title">PDF Tool</h1><p id="pdf-tool-desc"></p></section><section id="pdf-workspace" class="pdf-workspace"><label class="pdf-upload"><input type="file" id="pdf-files" accept="application/pdf,.pdf" multiple><span>Select PDF file(s)</span><small id="pdf-file-label">No files selected</small></label><div id="pdf-extra"></div><button id="pdf-run" class="button" disabled>Process</button><div id="pdf-output" class="pdf-output" aria-live="polite"></div></section><p class="privacy-note"><span class="privacy-icon">◈</span><span><strong>Local processing</strong><br>Files are processed in your browser. Files aren't uploaded. Large PDFs may require substantial memory.</span></p></main><div id="toast-root" aria-live="polite"></div><script src="assets/js/core.js"></script><script src="assets/js/ui.js"></script><script src="assets/js/pdf-tools.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#4f46e5"><title>PDF Tool · MyGitHub Tools</title><link rel="stylesheet" href="assets/css/framework.css"></head>
+<body class="app-body pdf-app">
+<header class="app-header"><div class="app-head-inner"><a class="brand" href="./"><span class="brand-mark">M</span><span>MyGitHub <small>Tools</small></span></a><button class="theme-btn" type="button" aria-label="Toggle theme" data-action="theme">◐</button></div></header>
+<main class="app-main pdf-main">
+<a class="back-link" href="pdf-tools.html">← All PDF tools</a>
+<section class="app-welcome pdf-welcome"><span class="eyebrow">PDF WORKSPACE</span><div class="pdf-title-row"><div id="pdf-tool-icon" class="pdf-large-icon" aria-hidden="true">📄</div><div><h1 id="pdf-tool-title">PDF Tool</h1><p id="pdf-tool-desc"></p></div></div></section>
+<section id="pdf-workspace" class="pdf-workspace">
+<div class="pdf-upload" id="pdf-dropzone"><input type="file" id="pdf-files" accept="application/pdf,.pdf" multiple><div class="pdf-drop-content"><span class="pdf-upload-icon" aria-hidden="true">↑</span><strong>Choose PDF file(s) or drop them here</strong><small id="pdf-file-label">PDF files · local processing</small></div></div>
+<div id="pdf-file-list" class="pdf-file-list" aria-live="polite"></div><div id="pdf-extra"></div>
+<button id="pdf-run" class="button pdf-process-btn" disabled>Process PDF</button>
+<div id="pdf-output" class="pdf-output" aria-live="polite"></div>
+</section>
+<aside class="privacy-note"><span class="privacy-icon">◈</span><span><strong>Private, local processing</strong><br>Files are processed in your browser and aren't uploaded. Very large PDFs may use significant memory.</span></aside>
+</main><div id="toast-root" aria-live="polite"></div>
+<script src="assets/js/core.js"></script><script src="assets/js/ui.js"></script><script src="assets/js/pdf-tools.js"></script></body></html>
