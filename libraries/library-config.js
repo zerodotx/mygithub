@@ -1,0 +1,1 @@
+window.LibraryConfig={pdfLib:{global:"PDFLib",timeout:12000,urls:["https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js","https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js","https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"]}};
