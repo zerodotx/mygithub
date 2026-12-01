@@ -1,0 +1,1 @@
+(()=>{const D={blob(b,n){if(!(b instanceof Blob))throw TypeError("Blob required");const u=URL.createObjectURL(b),a=document.createElement("a");a.href=u;a.download=n||"download";a.click();setTimeout(()=>URL.revokeObjectURL(u),1500)},data(d,n,t="application/octet-stream"){this.blob(new Blob([d],{type:t}),n)}};window.MiniTools.download=D})();
