@@ -1,6 +1,6 @@
 (()=>{"use strict";
 const $=s=>document.querySelector(s),workspace=$("#pdf-workspace"),fileinput=$("#pdf-files"),extra=$("#pdf-extra"),output=$("#pdf-output"),run=$("#pdf-run"),drop=$("#pdf-dropzone"),filelist=$("#pdf-file-list");
-const desc={split:"Extract selected pages, split every page, or split using custom ranges.",merge:"Combine multiple PDF files into one document.",images:"Convert each PDF page into a downloadable PNG image.",rotate:"Rotate all pages in your PDF and save a new file.",text:"Extract selectable text from your PDF into a text file."};
+const desc={split:"Extract selected pages, split every page, or split using custom ranges.",merge:"Combine multiple PDF files into one document.",images:"Convert selected PDF pages into PNG images packaged in a ZIP file.",rotate:"Rotate all pages in your PDF and save a new file.",text:"Extract selectable text from your PDF into a text file."};
 const titles={split:"Split PDF",merge:"Merge PDFs",images:"PDF to Images",rotate:"Rotate PDF",text:"Extract PDF Text"};
 const icons={split:"✂",merge:"▤",images:"▧",rotate:"↻",text:"≡"};let active="",selected=[];
 function load(urls){return new Promise((ok,no)=>{let i=0;function next(){if(i===urls.length){no(Error("Library could not be loaded. Check your connection."));return}const s=document.createElement("script");s.src=urls[i++];s.onload=ok;s.onerror=next;document.head.append(s)}next()})}
