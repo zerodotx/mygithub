@@ -7,13 +7,12 @@
   function runMarkup(target, markup) {
     if (!target || typeof markup !== "string" || !markup.trim()) return false;
 
-    // Parse the provider snippet, then recreate scripts so normal script tags execute.
     const template = document.createElement("template");
     template.innerHTML = markup.trim();
-    const scripts = Array.from(template.content.querySelectorAll("script"));
+    const fragment = template.content;
+    const scripts = Array.from(fragment.querySelectorAll("script"));
 
-    target.replaceChildren(template.content.cloneNode(true));
-
+    // Recreate scripts while they are still in the fragment; they execute when appended.
     scripts.forEach(original => {
       const script = document.createElement("script");
       Array.from(original.attributes).forEach(attr => script.setAttribute(attr.name, attr.value));
@@ -21,8 +20,12 @@
       original.replaceWith(script);
     });
 
-    target.hidden = false;
-    target.classList.add("ad-loaded");
+    if (target !== document.head) target.replaceChildren();
+    target.append(fragment);
+    if (target !== document.head) {
+      target.hidden = false;
+      target.classList.add("ad-loaded");
+    }
     return true;
   }
 
